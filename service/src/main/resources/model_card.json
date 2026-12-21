@@ -1,0 +1,204 @@
+{
+  "model_id": "StackedEnsemble_AllModels_1_AutoML_1_20261221_143606",
+  "algorithm": "stackedensemble",
+  "h2o_version": "3.46.0.9",
+  "target": "churned_90d",
+  "positive_class": "yes",
+  "rows": {
+    "train": 17569,
+    "valid": 3724,
+    "test": 3707
+  },
+  "test_metrics": {
+    "auc": 0.7478,
+    "pr_auc": 0.3512,
+    "logloss": 0.3653,
+    "f1_threshold": 0.1981,
+    "f1": 0.3995
+  },
+  "leaderboard_top5": [
+    {
+      "model_id": "StackedEnsemble_AllModels_1_AutoML_1_20261221_143606",
+      "auc": 0.7601,
+      "logloss": 0.3696,
+      "aucpr": 0.3896
+    },
+    {
+      "model_id": "StackedEnsemble_BestOfFamily_1_AutoML_1_20261221_143606",
+      "auc": 0.7595,
+      "logloss": 0.3699,
+      "aucpr": 0.3881
+    },
+    {
+      "model_id": "GBM_grid_1_AutoML_1_20261221_143606_model_3",
+      "auc": 0.7558,
+      "logloss": 0.3736,
+      "aucpr": 0.3782
+    },
+    {
+      "model_id": "GBM_5_AutoML_1_20261221_143606",
+      "auc": 0.7526,
+      "logloss": 0.3748,
+      "aucpr": 0.369
+    },
+    {
+      "model_id": "GBM_1_AutoML_1_20261221_143606",
+      "auc": 0.7492,
+      "logloss": 0.375,
+      "aucpr": 0.3719
+    }
+  ],
+  "variable_importance_model": "GBM_grid_1_AutoML_1_20261221_143606_model_3",
+  "variable_importance": [
+    {
+      "variable": "missed_sips_6m",
+      "scaled_importance": 1.0
+    },
+    {
+      "variable": "redemption_requests_90d",
+      "scaled_importance": 0.8598
+    },
+    {
+      "variable": "kyc_status",
+      "scaled_importance": 0.6153
+    },
+    {
+      "variable": "portfolio_value",
+      "scaled_importance": 0.5455
+    },
+    {
+      "variable": "tenure_months",
+      "scaled_importance": 0.4056
+    },
+    {
+      "variable": "xirr_pct",
+      "scaled_importance": 0.3962
+    },
+    {
+      "variable": "support_tickets_90d",
+      "scaled_importance": 0.3046
+    },
+    {
+      "variable": "monthly_sip_amount",
+      "scaled_importance": 0.2451
+    },
+    {
+      "variable": "active_sips",
+      "scaled_importance": 0.2212
+    },
+    {
+      "variable": "max_drawdown_pct",
+      "scaled_importance": 0.158
+    },
+    {
+      "variable": "num_funds",
+      "scaled_importance": 0.1381
+    },
+    {
+      "variable": "app_logins_30d",
+      "scaled_importance": 0.1101
+    },
+    {
+      "variable": "age",
+      "scaled_importance": 0.0795
+    },
+    {
+      "variable": "city_tier",
+      "scaled_importance": 0.064
+    },
+    {
+      "variable": "channel",
+      "scaled_importance": 0.0483
+    },
+    {
+      "variable": "risk_profile",
+      "scaled_importance": 0.0331
+    }
+  ],
+  "features": [
+    {
+      "name": "tenure_months",
+      "type": "numeric"
+    },
+    {
+      "name": "age",
+      "type": "numeric"
+    },
+    {
+      "name": "city_tier",
+      "type": "categorical",
+      "levels": [
+        "tier1",
+        "tier2",
+        "tier3"
+      ]
+    },
+    {
+      "name": "channel",
+      "type": "categorical",
+      "levels": [
+        "app",
+        "distributor",
+        "web"
+      ]
+    },
+    {
+      "name": "risk_profile",
+      "type": "categorical",
+      "levels": [
+        "aggressive",
+        "conservative",
+        "moderate"
+      ]
+    },
+    {
+      "name": "kyc_status",
+      "type": "categorical",
+      "levels": [
+        "on_hold",
+        "pending_rekyc",
+        "verified"
+      ]
+    },
+    {
+      "name": "active_sips",
+      "type": "numeric"
+    },
+    {
+      "name": "monthly_sip_amount",
+      "type": "numeric"
+    },
+    {
+      "name": "missed_sips_6m",
+      "type": "numeric"
+    },
+    {
+      "name": "num_funds",
+      "type": "numeric"
+    },
+    {
+      "name": "portfolio_value",
+      "type": "numeric"
+    },
+    {
+      "name": "xirr_pct",
+      "type": "numeric"
+    },
+    {
+      "name": "max_drawdown_pct",
+      "type": "numeric"
+    },
+    {
+      "name": "app_logins_30d",
+      "type": "numeric"
+    },
+    {
+      "name": "support_tickets_90d",
+      "type": "numeric"
+    },
+    {
+      "name": "redemption_requests_90d",
+      "type": "numeric"
+    }
+  ]
+}
