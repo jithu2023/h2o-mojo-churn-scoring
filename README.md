@@ -1,5 +1,7 @@
 # H2O MOJO Churn Scoring
 
+[![CI](https://github.com/jithu2023/h2o-mojo-churn-scoring/actions/workflows/ci.yml/badge.svg)](https://github.com/jithu2023/h2o-mojo-churn-scoring/actions/workflows/ci.yml)
+
 Train a model with **H2O-3 AutoML** in Python, export it as a **MOJO**, and serve it from a
 **Spring Boot (Java 21)** REST service that runs in **Docker** and on **Kubernetes**.
 
