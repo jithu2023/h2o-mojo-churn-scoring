@@ -1,0 +1,18 @@
+{
+  "tenure_months": 5,
+  "age": 26,
+  "city_tier": "tier3",
+  "channel": "distributor",
+  "risk_profile": "conservative",
+  "kyc_status": "on_hold",
+  "active_sips": 1,
+  "monthly_sip_amount": 1000,
+  "missed_sips_6m": 4,
+  "num_funds": 1,
+  "portfolio_value": 4200,
+  "xirr_pct": -3.5,
+  "max_drawdown_pct": 21.0,
+  "app_logins_30d": 0,
+  "support_tickets_90d": 3,
+  "redemption_requests_90d": 2
+}
