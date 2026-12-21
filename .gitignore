@@ -1,0 +1,18 @@
+# Build output
+service/target/
+*.class
+
+# Local-only MOJO runtime (Maven pulls h2o-genmodel for the service)
+model/h2o-genmodel.jar
+
+# Python / H2O
+__pycache__/
+*.pyc
+.venv/
+h2ologs/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
