@@ -1,0 +1,5 @@
+service/target
+data
+training
+.git
+model/h2o-genmodel.jar
